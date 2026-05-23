@@ -20,7 +20,7 @@
 
 package com.optimaize.langdetect.cybozu.util;
 
-import org.jetbrains.annotations.NotNull;
+import org.jspecify.annotations.Nullable;
 
 import java.io.Serializable;
 import java.util.HashMap;
@@ -69,7 +69,7 @@ public class LangProfile implements Serializable {
     /**
      * The language name (identifier).
      */
-    private String name = null;
+    private @Nullable String name = null;
 
     /**
      * Key = ngram, value = count.
@@ -105,7 +105,7 @@ public class LangProfile implements Serializable {
      * Add n-gram to profile
      * @param gram
      */
-    public void add(@NotNull String gram) {
+    public void add(String gram) {
         if (name == null) throw new IllegalStateException();
         int len = gram.length();
         if (len < 1 || len > NGram.N_GRAM) {

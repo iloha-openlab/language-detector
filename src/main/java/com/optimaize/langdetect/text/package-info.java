@@ -21,4 +21,7 @@
  *
  * @author Fabian Kessler
  */
+@NullMarked
 package com.optimaize.langdetect.text;
+
+import org.jspecify.annotations.NullMarked;
