@@ -1,14 +1,14 @@
 # language-detector
 
-A fork of language-detector project to maintain for OmegaT.
+A fork of the language-detector project to maintain for OmegaT.
 
 ## changes
 
 - Build against Java 11 or later
 - Bump dependencies
     - guava@33.4.8-jre
-    - jetbrains-annotations@23.1.0
     - slf4j@2.0.17
+    - jspecify@1.0.0
 - Add Automatic-Module-Name as "org.omegat.languagedetector"
 
 ## Usage
