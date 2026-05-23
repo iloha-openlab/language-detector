@@ -17,8 +17,7 @@
 package com.optimaize.langdetect.text;
 
 import com.google.common.collect.ImmutableList;
-import org.jetbrains.annotations.NotNull;
-import org.jetbrains.annotations.Nullable;
+import org.jspecify.annotations.Nullable;
 
 import java.util.List;
 
@@ -35,7 +34,7 @@ public class MultiTextFilter implements TextFilter {
     /**
      * @param filters may be empty by definition
      */
-    public MultiTextFilter(@NotNull List<TextFilter> filters) {
+    public MultiTextFilter(List<TextFilter> filters) {
         if (filters.isEmpty()) {
             this.filters = null;
         } else {
