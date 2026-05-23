@@ -10,8 +10,8 @@ repositories {
 }
 
 dependencies {
+    implementation(libs.jspecify)
     implementation(libs.jsonic)
-    implementation(libs.jetbrains.annotations)
     implementation(libs.guava)
     implementation(libs.slf4j.api)
     testImplementation(libs.testng)
