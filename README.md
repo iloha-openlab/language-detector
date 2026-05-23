@@ -19,7 +19,7 @@ Language Detection Library for Java
     <dependency>
         <groupId>org.omegat</groupId>
         <artifactId>language-detector</artifactId>
-        <version>0.6-3</version>
+        <version>0.6-4</version>
     </dependency>
 ```
 

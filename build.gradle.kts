@@ -23,7 +23,7 @@ dependencies {
 }
 
 group = "org.omegat"
-version = "0.6-4-SNAPSHOT"
+version = "0.6-4"
 description = "language-detector"
 
 java {
